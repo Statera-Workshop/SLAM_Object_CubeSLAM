@@ -1,0 +1,36 @@
+{
+  "model": "cpu_sl_cubeslam_s781",
+  "group": "SLAM",
+  "stage": "S-run",
+  "metric": "trajectory_skill",
+  "value": 0.9575982890504896,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 03:45:46",
+  "extra": {
+    "ate_m": 0.037930677821558956,
+    "ate_reference_m": 0.8945553604363904,
+    "reference": "odometry",
+    "path_points": 40,
+    "seconds_per_run": 40.2,
+    "light_reimplementation": true,
+    "data": "simulated",
+    "seed": 781,
+    "objects": 6,
+    "image_cuboids": 216,
+    "detections": 216,
+    "median_object_error_m": 0.0228877405677406,
+    "median_object_error_at_start_m": 0.2825031114771177,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.022,
+  "end": "2027-01-02 03:47:07"
+}
